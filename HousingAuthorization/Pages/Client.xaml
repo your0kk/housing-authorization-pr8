@@ -1,0 +1,11 @@
+﻿<Page x:Class="HousingAuthorization.Pages.Client"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:local="clr-namespace:HousingAuthorization.Pages"
+      Title="Кабинет жильца">
+    <StackPanel VerticalAlignment="Center">
+        <local:Profile x:Name="profile" />
+        <TextBlock x:Name="description" Text="Лицевой счёт" Margin="0,18,0,0"
+                   FontSize="18" HorizontalAlignment="Center"/>
+    </StackPanel>
+</Page>
